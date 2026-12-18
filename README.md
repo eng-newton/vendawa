@@ -1,7 +1,7 @@
 # Vendawa (`Vendawa_v1`)
 
 > **Automated, Prescription-Verified Medication Dispensing System**  
-> Built by **Newton Kamau** · [Portfolio](https://engnewtonkamau.vercel.app) · [GitHub](https://github.com/newton_f150)
+> Built by **Newton Kamau** · [Portfolio](https://engnewtonkamau.vercel.app) · [GitHub](https://github.com/newton_f150) · [Live Platform](https://vendawa.vercel.app) · [POS Terminal](https://pos.vendawa.vercel.app)
 
 ---
 
@@ -37,33 +37,29 @@ Vendawa handles the full medication pickup workflow—from scanning a doctor-iss
 
 ## 🛠 How It's Built (Core Subsystems)
 
-* **Mechanical & CAD:** Cabinet layout, dispensing chutes, pickup tray, and actuator mounts designed in **SolidWorks**.
-* **Industrial Automation (PLC & HMI):** Deterministic dispensing logic, safety interlocks, fault latching, and operator diagnostics built in **Siemens TIA Portal V21** (Organization, Function, and Data Blocks plus HMI screens).
-* **Embedded Edge:** **STM32 / ESP32** microcontrollers handling low-level actuator driving, dual-sensor reading, and hardware telemetry.
-* **POS & Kiosk Terminal:** **Raspberry Pi 5** with a capacitive touchscreen and 2D barcode/QR scanner for patient/pharmacist interaction, queue management, and POS checkout/release flow.
-* **Backend & Database:** **Rust** (`axum`, `sqlx`, `tokio`) and **PostgreSQL** powering prescription validation, inventory tracking, role-based access, and immutable audit logs.
-* **Websites & Dashboard:** **Next.js** web interfaces for live stock monitoring, fault alerts, dispense history, and public product documentation.
+- **Mechanical & CAD:** Cabinet layout, dispensing chutes, pickup tray, and actuator mounts designed in **SolidWorks**.
+- **Industrial Automation (PLC & HMI):** Deterministic dispensing logic, safety interlocks, fault latching, and operator diagnostics built in **Siemens TIA Portal V21** (Organization, Function, and Data Blocks plus HMI screens).
+- **Embedded Edge:** **STM32 / ESP32** microcontrollers handling low-level actuator driving, dual-sensor reading, and hardware telemetry.
+- **POS & Kiosk Terminal:** **Raspberry Pi 5** with a capacitive touchscreen and 2D barcode/QR scanner for patient/pharmacist interaction, queue management, and POS checkout/release flow.
+- **Backend & Database:** **Rust** (`axum`, `sqlx`, `tokio`) and **PostgreSQL** powering prescription validation, inventory tracking, role-based access, and immutable audit logs.
+- **Websites & Dashboard:** **Next.js** web interfaces for live stock monitoring, fault alerts, dispense history, and public product documentation.
+
+---
+
+## 🌐 Live Deployments
+
+- **Vendawa Platform & Website:** [https://vendawa.vercel.app](https://vendawa.vercel.app)
+- **POS Terminal:** [https://pos.vendawa.vercel.app](https://pos.vendawa.vercel.app)
+- **Dashboard:** [https://vendawa.vercel.app/dashboard](https://vendawa.vercel.app/dashboard) *(update if hosted on a separate subdomain)*
+- **Kiosk Demo:** *(add direct URL)*
 
 ---
 
 ## 🛡 Safety & Reliability Guarantees
 
-* **No-Ghost-Dispense Protection:** If dual-sensor confirmation does not trigger within the timeout window, the system flags a jam or empty-slot fault instead of marking the prescription as fulfilled.
-* **Hardware Interlocks:** Open service doors or a triggered E-Stop immediately inhibit all mechanical actuation.
-* **Full Traceability:** Every dispense event links a timestamp, prescription ID, slot ID, and physical confirmation result.
-
----
-
-## 📌 Project Status & Media
-
-*This README is a living document. As each subsystem is finalized, I will drop in the corresponding visuals, exports, and links below:*
-
-* **SolidWorks CAD Diagrams & Renders:** *(coming soon)*
-* **POS & Kiosk UI Screenshots:** *(coming soon)*
-* **Siemens TIA Portal PLC Program Blocks & HMI Screens:** *(coming soon)*
-* **Electrical / PCB Schematics:** *(coming soon)*
-* **Websites & Dashboard Links:** *(coming soon)*
-* **Demo Video:** *(coming soon)*
+- **No-Ghost-Dispense Protection:** If dual-sensor confirmation does not trigger within the timeout window, the system flags a jam or empty-slot fault instead of marking the prescription as fulfilled.
+- **Hardware Interlocks:** Open service doors or a triggered E-Stop immediately inhibit all mechanical actuation.
+- **Full Traceability:** Every dispense event links a timestamp, prescription ID, slot ID, and physical confirmation result.
 
 ---
 
@@ -87,8 +83,6 @@ Vendawa handles the full medication pickup workflow—from scanning a doctor-iss
 
 ### 🌐 Websites & Monitoring Dashboard
 ![Pharmacist Dashboard](assets/web-dashboard.png)
-* **Dashboard:** *(add live URL)*
-* **Product Website:** *(add live URL)*
 
 ### 🎥 Hardware & System Demo Video
 > Note: On GitHub, dragging and dropping an `.mp4` directly into your README editor automatically creates a playable inline video embed. You can also link or embed it directly from `assets/`:
@@ -97,6 +91,8 @@ Vendawa handles the full medication pickup workflow—from scanning a doctor-iss
 
 *(If your Markdown viewer doesn't render `<video>` tags directly, use a clickable thumbnail or direct link instead:)*
 [![Watch Vendawa Demo](assets/demo-thumbnail.png)](assets/vendawa-demo.mp4)
+
+---
 
 ## 📄 License
 
